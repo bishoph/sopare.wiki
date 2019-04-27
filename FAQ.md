@@ -15,3 +15,15 @@ This is called a false positive. It can be prevented with better training, a dif
 
 ### What is a token?
 A token is a single entity from a sequence that (in best case) can be encountered again under similar circumstances. Here is a blog post that hopefully sheds some light into this: [https://www.bishoph.org/smart-home-and-voice-control-sopare-beta-testing/](https://www.bishoph.org/smart-home-and-voice-control-sopare-beta-testing/).
+
+### Can I install dependencies via pip?
+Yes, as follows:
+```
+sudo apt update
+sudo apt install python-pip
+
+pip install numpy
+pip install scipy
+sudo apt-get install python-pyaudio
+pip install matplotlib
+```
